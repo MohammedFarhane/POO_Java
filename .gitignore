@@ -11,6 +11,9 @@ bin/
 build/
 target/
 
+# Énoncés des labos (documents du prof)
+*.pdf
+
 # OS
 .DS_Store
 Thumbs.db

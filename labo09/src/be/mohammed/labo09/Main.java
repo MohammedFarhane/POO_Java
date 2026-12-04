@@ -1,5 +1,7 @@
+package be.mohammed.labo09;
+
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Labo 07");
+        System.out.println("Labo 09");
     }
 }

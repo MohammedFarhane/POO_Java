@@ -10,7 +10,9 @@ _À compléter._
 
 ## Lancer
 
-```bash
-javac -d out src/*.java
-java -cp out Main
+Depuis le dossier `labo04`, dans PowerShell :
+
+```powershell
+javac -d out (Get-ChildItem -Recurse src -Filter *.java).FullName
+java -cp out be.mohammed.labo04.Main
 ```

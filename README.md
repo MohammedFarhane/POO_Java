@@ -17,8 +17,9 @@ Exercices de programmation orientée objet en Java.
 
 ## Compiler et lancer un labo
 
-```bash
-cd labo01
-javac -d out src/*.java
-java -cp out Main
+Depuis le dossier du labo (ex. `labo01`), dans PowerShell :
+
+```powershell
+javac -d out (Get-ChildItem -Recurse src -Filter *.java).FullName
+java -cp out be.mohammed.labo01.Main
 ```
