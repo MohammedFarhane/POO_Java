@@ -11,7 +11,7 @@ bin/
 build/
 target/
 
-# Énoncés des labos (documents du prof)
+# Énoncés des labos
 *.pdf
 
 # OS
